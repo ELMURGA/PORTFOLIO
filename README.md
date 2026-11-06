@@ -69,7 +69,7 @@ Selección de proyectos reales en producción para clientes y marcas:
 | **Quirimba** | Catálogo digital y tienda de moda femenina con identidad visual | HTML5 · CSS3 · JS · Vercel | [quirimba.vercel.app ↗](https://quirimba.vercel.app) |
 | **Hermanos Hervás** | Restaurante y eventos con carta interactiva y reservas de mesa | Next.js · React · Sass · Vercel | [hermanos-hervas.vercel.app ↗](https://hermanos-hervas.vercel.app) |
 | **JoCar Automóviles** | Concesionario de ocasión premium con catálogo y tasación online | HTML5 · CSS3 · JS | [jocarautomoviles.com ↗](https://www.jocarautomoviles.com) |
-| **Jándula Moda** | Tienda de moda en Utrera con catálogo de colecciones | Next.js · React · Vercel | [jandulamodautrera.es ↗](https://jandulamodautrera.es) |
+| **Jándula Moda** | Tienda de moda en Utrera con catálogo de colecciones | React · Vite · Sanity · Supabase · Stripe | [jandulamodautrera.com ↗](https://jandulamodautrera.com) |
 
 ---
 
@@ -108,8 +108,9 @@ PORTFOLIO/
 │
 ├── 📁 js/                           # Lógica cliente y utilidades JS
 │   ├── script-common.js             # Comportamiento global (scroll, navbar, menú móvil)
-│   ├── script-index.js              # Datos de proyectos destacados y modal interactivo
-│   ├── script-proyectos.js          # Filtrado dinámico por stack y categoría
+│   ├── script-index.js              # Carrusel de marcas y scroll a contacto
+│   ├── projects-data.js             # Datos de todos los proyectos (fuente única)
+│   ├── projects-showcase.js         # Visor interactivo, rejilla con filtros y ficha
 │   └── script-contacto.js           # Validación y envío asíncrono con Formspree
 │
 ├── 📁 Imagenes/                     # Assets visuales optimizados

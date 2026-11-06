@@ -137,7 +137,8 @@
 
     <!-- Custom CSS Files -->
     <link rel="stylesheet" href="css/style-common.css?v=20261011">
-    <link rel="stylesheet" href="css/style-index.css?v=20261011">
+    <link rel="stylesheet" href="css/style-index.css?v=20261106b">
+    <link rel="stylesheet" href="css/projects-showcase.css?v=20261106b">
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -300,8 +301,6 @@
             <div class="swiper client-swiper">
                 <div class="swiper-wrapper items-center">
                     <!-- Slides -->
-                    <div class="swiper-slide"><img src="Imagenes/clientes/logodazenty.webp" alt="Logo Cliente 1"
-                            class="mx-auto" loading="lazy" width="1600" height="1600"></div>
                     <div class="swiper-slide"><img src="Imagenes/clientes/logosevilla.svg" alt="Logo Cliente 2"
                             class="mx-auto" loading="lazy"></div>
                     <div class="swiper-slide"><img src="Imagenes/clientes/costasol.webp" alt="Logo Cliente 3"
@@ -316,6 +315,12 @@
                             class="mx-auto" loading="lazy"></div>
                     <div class="swiper-slide"><img src="Imagenes/clientes/logo-jandula.webp" alt="Logo Cliente 9"
                             class="mx-auto" loading="lazy"></div>
+                    <div class="swiper-slide"><img src="Imagenes/clientes/logo-jocar.webp" alt="Logo de JoCar Automóviles"
+                            class="mx-auto" loading="lazy" width="534" height="600"></div>
+                    <div class="swiper-slide"><img src="Imagenes/clientes/logo-bodegas-acosta.webp" alt="Logo de Bodegas Acosta"
+                            class="mx-auto" loading="lazy" width="395" height="184"></div>
+                    <div class="swiper-slide"><img src="Imagenes/clientes/logo-quirimba.webp" alt="Logo de Quirimba"
+                            class="mx-auto" loading="lazy" width="800" height="174"></div>
 
                 </div>
             </div>
@@ -639,96 +644,11 @@
         </section>
 
         <!-- Projects Section -->
-        <section id="proyectos" class="my-24 reveal">
-            <h2 class="text-3xl md:text-5xl font-archivo-black text-center mb-4">Proyectos Destacados</h2>
-            <p class="text-center text-gray-400 mb-16 max-w-2xl mx-auto">Una selección de mis trabajos más recientes en
-                desarrollo web y frontend</p>
+        <section id="proyectos" class="my-24 reveal" aria-labelledby="proyectos-title">
+            <h2 id="proyectos-title" class="text-3xl md:text-5xl font-archivo-black text-center mb-4">Proyectos Destacados</h2>
+            <p class="text-center text-gray-400 mb-12 md:mb-16 max-w-2xl mx-auto">Explora cada web aquí mismo: haz scroll dentro de la pantalla o cambia a la vista móvil, sin salir de mi portfolio.</p>
 
-            <!-- Projects Grid -->
-            <div class="projects-grid-container max-w-7xl mx-auto">
-
-                <!-- Proyecto: Dazenty -->
-                <article class="project-card-modern group" data-project="dazenty">
-                    <div class="project-image-container">
-                        <img src="Imagenes/proyectos/dazenty.webp" alt="Dazenty Website" loading="lazy"
-                            class="project-img-modern" />
-                        <div class="project-overlay-modern">
-                            <button class="view-project-btn" data-project="dazenty">Ver Proyecto</button>
-                        </div>
-                    </div>
-                    <div class="project-content-modern">
-                        <div class="project-tags">
-                            <span class="project-tag">Next.js</span>
-                            <span class="project-tag">React</span>
-                            <span class="project-tag">n8n</span>
-                        </div>
-                        <h3 class="project-title-modern">Dazenty</h3>
-                        <p class="project-description-modern">Agencia de diseño, desarrollo web y automatizaciones con n8n. Next.js, React y Vercel.</p>
-                    </div>
-                </article>
-
-                <!-- Proyecto: Andalcar -->
-                <article class="project-card-modern group" data-project="andalcar">
-                    <div class="project-image-container">
-                        <img src="Imagenes/proyectos/web_andalcar.webp" alt="Andalcar Alquiler de Coches" loading="lazy"
-                            class="project-img-modern" />
-                        <div class="project-overlay-modern">
-                            <button class="view-project-btn" data-project="andalcar">Ver Proyecto</button>
-                        </div>
-                    </div>
-                    <div class="project-content-modern">
-                        <div class="project-tags">
-                            <span class="project-tag">HTML5</span>
-                            <span class="project-tag">Tailwind</span>
-                            <span class="project-tag">JavaScript</span>
-                        </div>
-                        <h3 class="project-title-modern">Andalcar</h3>
-                        <p class="project-description-modern">Plataforma de reservas de alquiler de vehículos en Conil y aeropuertos de Andalucía.</p>
-                    </div>
-                </article>
-
-                <!-- Proyecto: Jandula -->
-                <article class="project-card-modern group" data-project="jandula">
-                    <div class="project-image-container">
-                        <img src="Imagenes/proyectos/newweb-jandula.webp" alt="Jándula Moda Utrera" loading="lazy"
-                            class="project-img-modern" />
-                        <div class="project-overlay-modern">
-                            <button class="view-project-btn" data-project="jandula">Ver Proyecto</button>
-                        </div>
-                    </div>
-                    <div class="project-content-modern">
-                        <div class="project-tags">
-                            <span class="project-tag">Next.js</span>
-                            <span class="project-tag">React</span>
-                        </div>
-                        <h3 class="project-title-modern">Jándula Moda</h3>
-                        <p class="project-description-modern">Tienda de moda en Utrera con catálogo de colecciones.
-                            Next.js y React.</p>
-                    </div>
-                </article>
-
-                <!-- Proyecto: Jocars -->
-                <article class="project-card-modern group" data-project="jocars">
-                    <div class="project-image-container">
-                        <img src="Imagenes/proyectos/web_jcautos.webp" alt="JoCar Automóviles" loading="lazy"
-                            class="project-img-modern" />
-                        <div class="project-overlay-modern">
-                            <button class="view-project-btn" data-project="jocars">Ver Proyecto</button>
-                        </div>
-                    </div>
-                    <div class="project-content-modern">
-                        <div class="project-tags">
-                            <span class="project-tag">HTML5</span>
-                            <span class="project-tag">CSS3</span>
-                            <span class="project-tag">JavaScript</span>
-                        </div>
-                        <h3 class="project-title-modern">JoCar Automóviles</h3>
-                        <p class="project-description-modern">Web para concesionario de vehículos premium de ocasión con
-                            catálogo interactivo y filtros. HTML5, CSS3 y JS.</p>
-                    </div>
-                </article>
-
-            </div>
+            <div id="showcase-root" class="max-w-7xl mx-auto"></div>
 
             <!-- Ver más proyectos -->
             <div class="text-center mt-16">
@@ -743,36 +663,6 @@
                 </a>
             </div>
         </section>
-
-        <!-- Modal de Proyecto -->
-        <div id="project-modal" class="project-modal">
-            <div class="project-modal-overlay"></div>
-            <div class="project-modal-content">
-                <button class="project-modal-close" aria-label="Cerrar modal">
-                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"
-                        class="w-6 h-6">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                            d="M6 18L18 6M6 6l12 12" />
-                    </svg>
-                </button>
-
-                <div class="project-modal-body">
-                    <div class="project-modal-image">
-                        <img id="modal-project-image" alt="Proyecto">
-                    </div>
-
-                    <div class="project-modal-info">
-                        <div class="project-modal-tags" id="modal-project-tags"></div>
-                        <h3 class="project-modal-title" id="modal-project-title"></h3>
-                        <p class="project-modal-description" id="modal-project-description"></p>
-
-                        <div class="project-modal-details" id="modal-project-details"></div>
-
-                        <div class="project-modal-footer" id="modal-project-footer"></div>
-                    </div>
-                </div>
-            </div>
-        </div>
 
     </main>
 
@@ -867,7 +757,9 @@
 
     <!-- Custom JavaScript Files -->
     <script src="js/script-common.js?v=20261011" defer></script>
-    <script src="js/script-index.js?v=20261011" defer></script>
+    <script src="js/script-index.js?v=20261106b" defer></script>
+    <script src="js/projects-data.js?v=20261106b" defer></script>
+    <script src="js/projects-showcase.js?v=20261106b" defer></script>
 </body>
 
 </html>

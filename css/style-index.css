@@ -177,7 +177,9 @@
    ================================ */
 .client-swiper .swiper-slide img {
     max-height: 140px;
+    max-width: 100%;
     width: auto;
+    height: auto;
     object-fit: contain;
 }
 
