@@ -9,9 +9,9 @@
     const PROJECTS = window.PROJECTS || [];
     const IMG_BASE = new URL('../Imagenes/proyectos/live/', document.currentScript.src).href;
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const IMG_VERSION = '20261106b'; // cambiar al actualizar capturas para saltarse la caché
-    const img = (p, kind) => `${IMG_BASE}${p.id}-${kind}.webp?v=${IMG_VERSION}`;
-    const host = (url) => url.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '');
+    const IMG_VERSION = '20261119'; // cambiar al actualizar capturas para saltarse la caché
+    const img = (p, kind) => `${IMG_BASE}${p.id}-${kind}.${p.previewExtension || 'webp'}?v=${IMG_VERSION}`;
+    const host = (url) => (url || '').replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '') || 'Vista local';
     const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
     const defaultMode = () => (window.matchMedia('(max-width: 640px)').matches ? 'mobile' : 'desktop');
     const typeLabel = (p) => (p.type === 'software' ? 'Software' : 'Web');
@@ -27,10 +27,10 @@
             ${isM ? '<div class="pv-notch" aria-hidden="true"></div>' : `
             <div class="pv-chrome" aria-hidden="true">
                 <span class="pv-dots"><i></i><i></i><i></i></span>
-                <span class="pv-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>${esc(host(p.url))}</span>
+                <span class="pv-url"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>${esc(p.previewLabel || host(p.url))}</span>
             </div>`}
-            <div class="pv-screen" tabindex="0" role="region" aria-label="Vista ${isM ? 'móvil' : 'de escritorio'} de ${esc(p.name)}. Desplázate para recorrer la web.">
-                <img src="${img(p, mode)}" alt="Página completa de ${esc(p.name)} en ${isM ? 'móvil' : 'escritorio'}" loading="lazy" decoding="async">
+            <div class="pv-screen" tabindex="0" role="region" aria-label="Vista ${isM ? 'móvil' : 'de escritorio'} del proyecto ${esc(p.name)}. Desplázate para explorar la vista.">
+                <img src="${img(p, mode)}" alt="${esc(p.previewAlt || p.name)}" loading="lazy" decoding="async">
             </div>
             <div class="pv-hint" aria-hidden="true"><span>Desliza para explorar</span></div>
         </div>`;
@@ -66,6 +66,7 @@
     }
 
     function linkHTML(p, cls) {
+        if (!p.url) return '';
         return `<a class="${cls}" href="${p.url}" target="_blank" rel="noopener noreferrer">${esc(p.linkLabel || 'Visitar web')} ${ARROW}</a>`;
     }
 
@@ -211,7 +212,7 @@
 
     /* ---------- Proyectos: rejilla con filtros ---------- */
     function initGrid(root) {
-        const FILTERS = [['all', 'Todos'], ['web', 'Webs'], ['software', 'Software y apps'], ['react', 'React'], ['vanilla', 'HTML / CSS / JS']];
+        const FILTERS = [['all', 'Todos'], ['web', 'Webs'], ['software', 'Software y apps'], ['demo', 'Demos'], ['react', 'React'], ['vanilla', 'HTML / CSS / JS']];
         root.innerHTML = `
             <div class="pg-filters" role="group" aria-label="Filtrar proyectos">
                 ${FILTERS.map(([k, l], i) => `<button type="button" class="pg-filter" data-filter="${k}" aria-pressed="${i === 0}">${l}<span class="pg-count"></span></button>`).join('')}
@@ -220,9 +221,9 @@
                 ${PROJECTS.map((p) => `
                 <article class="pg-card" data-id="${p.id}" data-tags="${[p.type, ...p.filters].join(' ')}">
                     <button type="button" class="pg-shot" data-open="${p.id}" aria-label="Explorar ${esc(p.name)}">
-                        <span class="pg-chrome" aria-hidden="true"><span class="pv-dots"><i></i><i></i><i></i></span><span class="pg-url">${esc(host(p.url))}</span></span>
-                        <span class="pg-window"><img src="${img(p, 'cover')}" data-full="${img(p, 'desktop')}" alt="Captura de ${esc(p.name)}" loading="lazy" decoding="async"></span>
-                        <span class="pg-explore" aria-hidden="true">${ICON_DESKTOP} Explorar la web</span>
+                        <span class="pg-chrome" aria-hidden="true"><span class="pv-dots"><i></i><i></i><i></i></span><span class="pg-url">${esc(p.previewLabel || host(p.url))}</span></span>
+                        <span class="pg-window"><img src="${img(p, 'cover')}" data-full="${img(p, 'desktop')}" alt="${esc(p.previewAlt || ('Captura de ' + p.name))}" loading="lazy" decoding="async"></span>
+                        <span class="pg-explore" aria-hidden="true">${ICON_DESKTOP} ${p.type === 'software' ? 'Explorar el software' : 'Explorar la web'}</span>
                     </button>
                     <div class="pg-body">
                         <div class="pv-meta">${metaHTML(p)}</div>

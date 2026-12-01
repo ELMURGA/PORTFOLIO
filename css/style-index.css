@@ -184,69 +184,6 @@
 }
 
 /* ================================
-   GALERÍA DE TECNOLOGÍAS - Efecto Glow
-   ================================ */
-.glow-card {
-    position: relative;
-    overflow: hidden;
-    z-index: 1;
-}
-
-.glow-card::before {
-    content: '';
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    width: 120%;
-    height: 120%;
-    background: conic-gradient(
-        from 180deg at 50% 50%,
-        #3b82f6 0deg,
-        #ec4899 90deg,
-        #8b5cf6 180deg,
-        #14b8a6 270deg,
-        #3b82f6 360deg
-    );
-    filter: blur(25px);
-    z-index: -1;
-    animation: spin 6s linear infinite;
-}
-
-@keyframes spin {
-    from { transform: translate(-50%, -50%) rotate(0deg); }
-    to { transform: translate(-50%, -50%) rotate(360deg); }
-}
-
-.glow-card > .relative,
-.glow-card > a {
-    position: relative;
-    z-index: 2;
-}
-
-.glow-card a {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: #ffffff;
-    color: #111827;
-    transition: transform 0.18s ease, box-shadow 0.18s ease;
-}
-
-.glow-card a:hover {
-    transform: translateY(-6%);
-    box-shadow: 0 10px 30px rgba(0,0,0,0.12);
-}
-
-.glow-card img {
-    filter: none;
-    transition: transform 0.25s ease, filter 0.18s ease;
-}
-
-.glow-card img:hover {
-    transform: scale(1.08);
-}
-
-/* ================================
    SERVICIOS - Números 3D
    ================================ */
 .service-number {
@@ -747,10 +684,6 @@
     align-items: center;
     gap: 0.5rem;
     margin-top: 0.25rem;
-}
-
-.timeline-date::before {
-    content: '📅';
 }
 
 /* Botón Descargar CV */

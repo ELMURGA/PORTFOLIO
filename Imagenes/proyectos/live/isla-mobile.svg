@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" fill="none">
+  <defs><linearGradient id="bg" x1="18" y1="2" x2="370" y2="840" gradientUnits="userSpaceOnUse"><stop stop-color="#1B1B1E"/><stop offset="1" stop-color="#080809"/></linearGradient><linearGradient id="accent" x1="120" y1="0" x2="240" y2="0"><stop stop-color="#FF925A"/><stop offset="1" stop-color="#FF6B31"/></linearGradient></defs>
+  <rect width="390" height="844" rx="28" fill="url(#bg)"/>
+  <rect x="10" y="10" width="370" height="824" rx="24" fill="#0B0B0C" stroke="#333338"/>
+  <rect x="116" y="19" width="158" height="31" rx="16" fill="#020203"/>
+  <circle cx="249" cy="34" r="3" fill="#4B515A"/><circle cx="260" cy="34" r="3" fill="#4B515A"/>
+  <text x="32" y="95" fill="#A7A7AC" font-family="Inter,Arial,sans-serif" font-size="11" letter-spacing="3">ISLA · MACOS</text>
+  <text x="32" y="146" fill="#FAF9F7" font-family="Inter,Arial,sans-serif" font-size="29" font-weight="700">Tu Mac, en contexto.</text>
+  <text x="32" y="174" fill="#A1A1A7" font-family="Inter,Arial,sans-serif" font-size="13">Avisos y herramientas en la notch.</text>
+  <rect x="28" y="207" width="334" height="564" rx="24" fill="#19191C" stroke="#39393F"/>
+  <rect x="44" y="225" width="302" height="58" rx="19" fill="#030304" stroke="#2A2A2F"/>
+  <circle cx="67" cy="254" r="10" fill="url(#accent)"/><path d="M64 254h6M67 251v6" stroke="#1A1A1B" stroke-width="1.4" stroke-linecap="round"/>
+  <text x="86" y="250" fill="#F7F6F5" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600">Isla está activa</text>
+  <text x="86" y="266" fill="#87878D" font-family="Inter,Arial,sans-serif" font-size="9">Pasa el ratón para abrir el panel</text>
+  <text x="48" y="322" fill="#F4F3F1" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">Ahora suena</text>
+  <rect x="44" y="338" width="302" height="89" rx="16" fill="#28282D"/>
+  <circle cx="79" cy="382" r="21" fill="#45352D"/><path d="M78 368v22a6 6 0 1 1-4-5.6v-13l16-3v17a6 6 0 1 1-4-5.6v-13.4l-8 1.6Z" fill="#FF9A69"/>
+  <text x="112" y="376" fill="#F4F3F1" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="600">Night Drive</text>
+  <text x="112" y="395" fill="#A3A3AA" font-family="Inter,Arial,sans-serif" font-size="10">Spotify · En reproducción</text>
+  <rect x="274" y="380" width="8" height="8" rx="4" fill="#FF9A69"/><path d="M292 376v16M299 372v24M306 378v12" stroke="#FF9A69" stroke-width="2" stroke-linecap="round"/>
+  <text x="48" y="462" fill="#B0B0B6" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="1">TU DÍA</text>
+  <rect x="44" y="477" width="145" height="78" rx="14" fill="#252529"/>
+  <circle cx="68" cy="516" r="13" fill="#36363C"/><path d="M68 508v8l5 3" stroke="#FFC19D" stroke-width="1.7" stroke-linecap="round"/>
+  <text x="90" y="510" fill="#AFAFB5" font-family="Inter,Arial,sans-serif" font-size="9">CITA</text><text x="90" y="529" fill="#F5F4F2" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600">10:30</text>
+  <rect x="201" y="477" width="145" height="78" rx="14" fill="#252529"/>
+  <rect x="217" y="507" width="27" height="15" rx="3" stroke="#A3A3AA" stroke-width="1.3"/><rect x="245" y="511" width="2.5" height="6" rx="1" fill="#A3A3AA"/><rect x="220" y="510" width="19" height="9" rx="2" fill="#86D3A2"/>
+  <text x="254" y="510" fill="#AFAFB5" font-family="Inter,Arial,sans-serif" font-size="9">BATERÍA</text><text x="254" y="529" fill="#F5F4F2" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600">82%</text>
+  <text x="48" y="591" fill="#B0B0B6" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="1">AVISOS</text>
+  <rect x="44" y="606" width="302" height="67" rx="13" fill="#252529"/>
+  <circle cx="68" cy="639" r="15" fill="#372A3E"/><text x="63" y="644" fill="#D6A9FF" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700">C</text>
+  <text x="93" y="635" fill="#F5F4F2" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600">Claude Code espera</text>
+  <text x="93" y="653" fill="#9C9CA3" font-family="Inter,Arial,sans-serif" font-size="9">Decide desde la notch</text>
+  <rect x="44" y="686" width="302" height="56" rx="13" fill="#242428"/>
+  <circle cx="68" cy="714" r="14" fill="#24333A"/><text x="57" y="718" fill="#97D9EF" font-family="Inter,Arial,sans-serif" font-size="9" font-weight="700">n8n</text>
+  <text x="93" y="710" fill="#F5F4F2" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600">Flujo completado</text>
+  <text x="93" y="726" fill="#9C9CA3" font-family="Inter,Arial,sans-serif" font-size="9">Integración opcional</text>
+  <text x="32" y="803" fill="#7C7C83" font-family="Inter,Arial,sans-serif" font-size="10">Concepto visual · Aplicación nativa para macOS</text>
+</svg>

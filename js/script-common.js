@@ -123,7 +123,7 @@ document.addEventListener('DOMContentLoaded', function () {
         btn.addEventListener('click', function () {
             navigator.clipboard.writeText(btn.dataset.copy).then(function () {
                 const original = btn.textContent;
-                btn.textContent = '✓ Copiado';
+                btn.textContent = 'Copiado';
                 btn.classList.add('copied');
                 setTimeout(function () {
                     btn.textContent = original;

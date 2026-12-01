@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="85" y1="40" x2="1360" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#171719"/><stop offset="1" stop-color="#070708"/></linearGradient>
+    <linearGradient id="panel" x1="486" y1="250" x2="954" y2="712" gradientUnits="userSpaceOnUse"><stop stop-color="#242428"/><stop offset="1" stop-color="#171719"/></linearGradient>
+    <linearGradient id="accent" x1="690" y1="0" x2="760" y2="0" gradientUnits="userSpaceOnUse"><stop stop-color="#FF925A"/><stop offset="1" stop-color="#FF6B31"/></linearGradient>
+    <filter id="shadow" x="395" y="185" width="650" height="625" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="28"/></filter>
+  </defs>
+  <rect width="1440" height="960" rx="26" fill="url(#bg)"/>
+  <circle cx="721" cy="431" r="250" fill="#FF783F" opacity=".10" filter="url(#shadow)"/>
+  <text x="110" y="120" fill="#A7A7AC" font-family="Inter,Arial,sans-serif" font-size="16" letter-spacing="4">ISLA · MACOS</text>
+  <text x="110" y="208" fill="#FAF9F7" font-family="Inter,Arial,sans-serif" font-size="50" font-weight="700">Todo lo que pasa,</text>
+  <text x="110" y="270" fill="#FAF9F7" font-family="Inter,Arial,sans-serif" font-size="50" font-weight="700">a un toque de distancia.</text>
+  <text x="110" y="322" fill="#9B9BA2" font-family="Inter,Arial,sans-serif" font-size="20">Avisos, música y contexto en la notch de tu Mac.</text>
+  <rect x="110" y="372" width="114" height="42" rx="21" fill="url(#accent)"/>
+  <text x="135" y="399" fill="#151515" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">SWIFTUI</text>
+  <rect x="251" y="372" width="123" height="42" rx="21" fill="#29292D" stroke="#3D3D42"/>
+  <text x="276" y="399" fill="#D8D7DA" font-family="Inter,Arial,sans-serif" font-size="14">OPEN SOURCE</text>
+  <rect x="480" y="114" width="850" height="720" rx="24" fill="#101012" stroke="#3E3E43" stroke-width="2"/>
+  <rect x="495" y="129" width="820" height="690" rx="16" fill="#09090A"/>
+  <rect x="495" y="129" width="820" height="31" rx="15" fill="#1A1A1D"/>
+  <circle cx="517" cy="144" r="5" fill="#F16B63"/><circle cx="536" cy="144" r="5" fill="#E9B54A"/><circle cx="555" cy="144" r="5" fill="#51BD72"/>
+  <text x="574" y="149" fill="#77777D" font-family="Inter,Arial,sans-serif" font-size="11">MacBook Pro</text>
+  <rect x="824" y="129" width="165" height="31" rx="15" fill="#050506"/>
+  <circle cx="950" cy="144" r="3" fill="#48505B"/><circle cx="963" cy="144" r="3" fill="#48505B"/>
+  <rect x="783" y="167" width="247" height="57" rx="29" fill="#030304" stroke="#252529"/>
+  <circle cx="817" cy="195" r="10" fill="url(#accent)"/>
+  <path d="M814 195h6M817 192v6" stroke="#19191A" stroke-width="1.6" stroke-linecap="round"/>
+  <text x="839" y="191" fill="#F7F6F5" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="600">Isla está activa</text>
+  <text x="839" y="207" fill="#85858B" font-family="Inter,Arial,sans-serif" font-size="10">Pasa el ratón por la notch</text>
+  <rect x="636" y="248" width="540" height="491" rx="24" fill="#000" opacity=".58"/>
+  <rect x="628" y="240" width="540" height="491" rx="24" fill="url(#panel)" stroke="#39393F"/>
+  <text x="664" y="284" fill="#F4F3F1" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700">Tu día, de un vistazo</text>
+  <text x="1087" y="284" fill="#FF9A69" font-family="Inter,Arial,sans-serif" font-size="12">ISLA</text>
+  <rect x="660" y="308" width="476" height="87" rx="16" fill="#2B2B30"/>
+  <circle cx="700" cy="351" r="22" fill="#44342D"/>
+  <path d="M699 338v21a6 6 0 1 1-4-5.6v-13l16-3v16a6 6 0 1 1-4-5.6v-12.4l-8 1.6Z" fill="#FF9A69"/>
+  <text x="739" y="344" fill="#F4F3F1" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">Ahora suena</text>
+  <text x="739" y="367" fill="#A4A4AA" font-family="Inter,Arial,sans-serif" font-size="12">Night Drive · Spotify</text>
+  <rect x="1059" y="338" width="42" height="3" rx="1.5" fill="#5C5C62"/><rect x="1059" y="338" width="29" height="3" rx="1.5" fill="#FF8B58"/>
+  <rect x="660" y="410" width="229" height="86" rx="16" fill="#242428"/>
+  <circle cx="694" cy="453" r="19" fill="#34343A"/><path d="M694 441v12l8 5" stroke="#FFB88E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="723" y="445" fill="#B4B4BA" font-family="Inter,Arial,sans-serif" font-size="11">SIGUIENTE CITA</text>
+  <text x="723" y="469" fill="#F5F4F2" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600">Revisión · 10:30</text>
+  <rect x="907" y="410" width="229" height="86" rx="16" fill="#242428"/>
+  <rect x="937" y="438" width="33" height="17" rx="4" stroke="#9A9AA1" stroke-width="1.5"/><rect x="971" y="443" width="3" height="7" rx="1.5" fill="#9A9AA1"/><rect x="941" y="442" width="23" height="9" rx="2" fill="#86D3A2"/>
+  <text x="986" y="445" fill="#B4B4BA" font-family="Inter,Arial,sans-serif" font-size="11">BATERÍA</text>
+  <text x="986" y="469" fill="#F5F4F2" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600">82% · cargando</text>
+  <text x="664" y="535" fill="#A7A7AD" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="1">AVISOS RECIENTES</text>
+  <rect x="660" y="553" width="476" height="69" rx="14" fill="#222226"/>
+  <circle cx="691" cy="587" r="17" fill="#362A3D"/><text x="684" y="592" fill="#D6A9FF" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700">C</text>
+  <text x="721" y="582" fill="#F5F4F2" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600">Claude Code espera tu respuesta</text>
+  <text x="721" y="602" fill="#96969D" font-family="Inter,Arial,sans-serif" font-size="11">¿Permites ejecutar el comando?</text>
+  <rect x="1010" y="574" width="51" height="26" rx="13" fill="#284235"/><text x="1023" y="591" fill="#9EE0B4" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="600">Permitir</text>
+  <rect x="660" y="634" width="476" height="69" rx="14" fill="#222226"/>
+  <circle cx="691" cy="668" r="17" fill="#24333A"/><text x="684" y="673" fill="#97D9EF" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700">n8n</text>
+  <text x="721" y="663" fill="#F5F4F2" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600">El flujo terminó correctamente</text>
+  <text x="721" y="683" fill="#96969D" font-family="Inter,Arial,sans-serif" font-size="11">Avisos locales, servicios opcionales</text>
+  <text x="110" y="886" fill="#77777E" font-family="Inter,Arial,sans-serif" font-size="13">Concepto visual · Aplicación nativa para macOS</text>
+</svg>

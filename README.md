@@ -3,16 +3,16 @@
   
   # Alejandro Hernández Murga — Portfolio
 
-  ### ⚡ Full Stack Developer · Frontend Specialist
+  ### Full Stack Developer · Frontend Specialist
   
   <p align="center">
     Construyo aplicaciones web completas — interfaz, backend, deploy e integración de IA.
   </p>
 
-  [![Live Site](https://img.shields.io/badge/🌐_Live_Site-alejandro--murga.vercel.app-ff7a2a?style=for-the-badge)](https://alejandro-murga.vercel.app)
+  [![Live Site](https://img.shields.io/badge/Live_Site-alejandro--murga.vercel.app-ff7a2a?style=for-the-badge)](https://alejandro-murga.vercel.app)
   [![GitHub](https://img.shields.io/badge/GitHub-ELMURGA-181717?style=for-the-badge&logo=github)](https://github.com/ELMURGA/PORTFOLIO)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Alejandro_Hernández-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/alejandro-hern%C3%A1ndez-murga)
-  [![Email](https://img.shields.io/badge/Email-Contacto-EA4335?style=for-the-badge&logo=gmail)](mailto:alejandrohernandemurga@gmail.com)
+  [![Email](https://img.shields.io/badge/Email-Contacto-EA4335?style=for-the-badge&logo=gmail)](mailto:alejandrohernandezmurga@gmail.com)
 
   <br>
 
@@ -28,7 +28,7 @@
 
 ---
 
-## 📌 Perfil Profesional
+## Perfil Profesional
 
 Full Stack Developer con **más de 3 años de experiencia** construyendo soluciones digitales y productos web reales para clientes en toda España.
 
@@ -39,7 +39,7 @@ Full Stack Developer con **más de 3 años de experiencia** construyendo solucio
 
 ---
 
-## 🚀 Servicios & Especialidades
+## Servicios & Especialidades
 
 ```
   01. DESARROLLO FRONTEND & FULL STACK
@@ -57,23 +57,23 @@ Full Stack Developer con **más de 3 años de experiencia** construyendo solucio
 
 ---
 
-## 💻 Proyectos Destacados
+## Proyectos Destacados
 
 Selección de proyectos reales en producción para clientes y marcas:
 
 | Proyecto | Descripción | Stack | Enlace |
 |----------|-------------|-------|--------|
-| **Dazenty** | Agencia de diseño, desarrollo frontend y automatizaciones con n8n | Next.js · React · n8n · Vercel | [dazenty.com ↗](https://dazenty.com) |
-| **Andalcar** | Plataforma de alquiler de vehículos en Conil, Cádiz y aeropuertos | HTML5 · Tailwind · JS · Vercel | [andalcar.vercel.app ↗](https://andalcar.vercel.app) |
-| **Librería Isidoro \| iPapel** | Comercio digital con buscador escolar de libros y material por centro | JavaScript · E-commerce · Vercel | [ysidoro.vercel.app ↗](https://ysidoro.vercel.app) |
-| **Quirimba** | Catálogo digital y tienda de moda femenina con identidad visual | HTML5 · CSS3 · JS · Vercel | [quirimba.vercel.app ↗](https://quirimba.vercel.app) |
-| **Hermanos Hervás** | Restaurante y eventos con carta interactiva y reservas de mesa | Next.js · React · Sass · Vercel | [hermanos-hervas.vercel.app ↗](https://hermanos-hervas.vercel.app) |
-| **JoCar Automóviles** | Concesionario de ocasión premium con catálogo y tasación online | HTML5 · CSS3 · JS | [jocarautomoviles.com ↗](https://www.jocarautomoviles.com) |
-| **Jándula Moda** | Tienda de moda en Utrera con catálogo de colecciones | React · Vite · Sanity · Supabase · Stripe | [jandulamodautrera.com ↗](https://jandulamodautrera.com) |
+| **Dazenty** | Agencia de diseño, desarrollo frontend y automatizaciones con n8n | Next.js · React · n8n · Vercel | [dazenty.com](https://dazenty.com) |
+| **Andalcar** | Plataforma de alquiler de vehículos en Conil, Cádiz y aeropuertos | HTML5 · Tailwind · JS · Vercel | [andalcar.vercel.app](https://andalcar.vercel.app) |
+| **Librería Isidoro \| iPapel** | Comercio digital con buscador escolar de libros y material por centro | JavaScript · E-commerce · Vercel | [ysidoro.vercel.app](https://ysidoro.vercel.app) |
+| **Quirimba** | Catálogo digital y tienda de moda femenina con identidad visual | HTML5 · CSS3 · JS · Vercel | [quirimba.vercel.app](https://quirimba.vercel.app) |
+| **Hermanos Hervás** | Restaurante y eventos con carta interactiva y reservas de mesa | Next.js · React · Sass · Vercel | [hermanos-hervas.vercel.app](https://hermanos-hervas.vercel.app) |
+| **JoCar Automóviles** | Concesionario de ocasión premium con catálogo y tasación online | HTML5 · CSS3 · JS | [jocarautomoviles.com](https://www.jocarautomoviles.com) |
+| **Jándula Moda** | Tienda de moda en Utrera con catálogo de colecciones | React · Vite · Sanity · Supabase · Stripe | [jandulamodautrera.com](https://jandulamodautrera.com) |
 
 ---
 
-## 🛠️ Stack Tecnológico
+## Stack Tecnológico
 
 | Área | Tecnologías |
 |------|-------------|
@@ -86,47 +86,47 @@ Selección de proyectos reales en producción para clientes y marcas:
 
 ---
 
-## 📁 Estructura del Repositorio
+## Estructura del Repositorio
 
 ```bash
 PORTFOLIO/
-├── 📄 index.html                    # Landing page principal
-├── 📄 vercel.json                   # Configuración y cabeceras de despliegue en Vercel
-├── 📄 README.md                     # Documentación profesional del proyecto
+├── index.html                    # Landing page principal
+├── vercel.json                   # Configuración y cabeceras de despliegue en Vercel
+├── README.md                     # Documentación profesional del proyecto
 │
-├── 📁 pages/                        # Páginas secundarias del portfolio
+├── pages/                        # Páginas secundarias del portfolio
 │   ├── contacto.html                # Formulario de contacto y datos directos
 │   ├── proyectos.html               # Galería completa de proyectos con filtros
 │   └── certificados.html            # Certificaciones y titulaciones oficiales
 │
-├── 📁 css/                          # Arquitectura modular de estilos
+├── css/                          # Arquitectura modular de estilos
 │   ├── style-common.css             # Componentes globales (header, ticker, footer "Hablemos.")
 │   ├── style-index.css              # Estilos exclusivos de la landing page
 │   ├── style-proyectos.css          # Estilos de la galería y ventanas modal
 │   ├── style-contacto.css           # Estilos del formulario de contacto
 │   └── style-certificados.css       # Estilos de acreditaciones y diplomas
 │
-├── 📁 js/                           # Lógica cliente y utilidades JS
+├── js/                           # Lógica cliente y utilidades JS
 │   ├── script-common.js             # Comportamiento global (scroll, navbar, menú móvil)
 │   ├── script-index.js              # Carrusel de marcas y scroll a contacto
 │   ├── projects-data.js             # Datos de todos los proyectos (fuente única)
 │   ├── projects-showcase.js         # Visor interactivo, rejilla con filtros y ficha
 │   └── script-contacto.js           # Validación y envío asíncrono con Formspree
 │
-├── 📁 Imagenes/                     # Assets visuales optimizados
+├── Imagenes/                     # Assets visuales optimizados
 │   ├── logo/                        # Logotipo corporativo en formato WebP
 │   ├── personal/                    # Retrato hero y fotografía personal (WebP)
 │   ├── proyectos/                   # Mockups y capturas de trabajos realizados
 │   ├── clientes/                    # Logotipos vectoriales/WebP de clientes
 │   └── tech/                        # Iconografía técnica en SVG optimizado
 │
-└── 📁 documents/                    # Currículum vitae y descargables
+└── documents/                    # Currículum vitae y descargables
     └── Alejandro-Hernández-Murga .pdf
 ```
 
 ---
 
-## 🎨 Sistema de Diseño (Design System)
+## Sistema de Diseño (Design System)
 
 La identidad visual del sitio está basada en una estética oscura, moderna y tecnológica, inspirada en las mejores prácticas de UI contemporáneas:
 
@@ -139,7 +139,7 @@ La identidad visual del sitio está basada en una estética oscura, moderna y te
 
 ---
 
-## 💻 Ejecución en Local
+## Ejecución en Local
 
 Para visualizar o clonar el proyecto en tu entorno local:
 
@@ -170,7 +170,7 @@ Para visualizar o clonar el proyecto en tu entorno local:
 
 ---
 
-## ⚡ Rendimiento y Core Web Vitals
+## Rendimiento y Core Web Vitals
 
 El sitio ha sido diseñado con un enfoque estricto en rendimiento, logrando puntuaciones de primer nivel en Google Lighthouse:
 
@@ -182,7 +182,7 @@ El sitio ha sido diseñado con un enfoque estricto en rendimiento, logrando punt
 
 ---
 
-## 📬 Contacto & Enlaces
+## Contacto & Enlaces
 
 ¿Tienes un proyecto o buscas incorporar talento a tu equipo de desarrollo?
 
@@ -190,12 +190,12 @@ El sitio ha sido diseñado con un enfoque estricto en rendimiento, logrando punt
 
 | Canal | Enlace directo |
 |-------|----------------|
-| 🌐 **Portfolio en vivo** | [alejandro-murga.vercel.app](https://alejandro-murga.vercel.app) |
-| 💼 **LinkedIn** | [linkedin.com/in/alejandro-hernández-murga](https://www.linkedin.com/in/alejandro-hern%C3%A1ndez-murga) |
-| 💻 **GitHub** | [github.com/ELMURGA](https://github.com/ELMURGA) |
-| 📧 **Email** | [alejandrohernandemurga@gmail.com](mailto:alejandrohernandemurga@gmail.com) |
-| 📱 **Teléfono** | [+34 676 448 762](tel:+34676448762) |
-| 📸 **Instagram** | [@ale_h.m](https://www.instagram.com/ale_h.m/) |
+| **Portfolio en vivo** | [alejandro-murga.vercel.app](https://alejandro-murga.vercel.app) |
+| **LinkedIn** | [linkedin.com/in/alejandro-hernández-murga](https://www.linkedin.com/in/alejandro-hern%C3%A1ndez-murga) |
+| **GitHub** | [github.com/ELMURGA](https://github.com/ELMURGA) |
+| **Email** | [alejandrohernandezmurga@gmail.com](mailto:alejandrohernandezmurga@gmail.com) |
+| **Teléfono** | [+34 676 448 762](tel:+34676448762) |
+| **Instagram** | [@ale_h.m](https://www.instagram.com/ale_h.m/) |
 
 <br>
 
