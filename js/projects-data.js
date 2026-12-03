@@ -5,6 +5,24 @@
    ================================ */
 window.PROJECTS = [
     {
+        id: 'flowpocket',
+        name: 'FlowPocket',
+        type: 'software',
+        featured: true,
+        status: 'Nuevo · Open source',
+        year: '2026',
+        url: 'https://github.com/ELMURGA/flowpocket',
+        linkLabel: 'Ver repositorio',
+        previewLabel: 'Capturas en modo demo',
+        previewAlt: 'Pantallas de FlowPocket: bloqueo con Face ID, inicio con métricas de n8n y detalle de una ejecución fallida',
+        stack: ['Node.js', 'Hono', 'WebAuthn', 'PWA'],
+        filters: ['software'],
+        short: 'PWA de código abierto para ver, lanzar y reintentar flujos de n8n desde el móvil, desbloqueada con Face ID.',
+        description: 'FlowPocket es un panel de control autoalojado para n8n pensado para el móvil. Muestra el estado de la instancia, las ejecuciones y errores de las últimas 24 horas, el nodo exacto que falló y permite reintentar o lanzar flujos con Webhook. La API key de n8n se queda en el servidor: el móvil nunca la ve.',
+        role: ['Diseño de producto y de la interfaz móvil', 'Servidor en Node con Hono y cliente de la API de n8n', 'Desbloqueo con Face ID / Touch ID mediante passkeys (WebAuthn)', 'Seguridad: sesiones cortas, CSP estricta, anti-CSRF y límite de intentos'],
+        highlights: ['Del error al reintento en dos toques', 'Agrupa los flujos por cliente con una etiqueta de n8n', 'Modo demo para probarla en un minuto, sin instancia de n8n']
+    },
+    {
         id: 'isla',
         name: 'Isla',
         type: 'software',

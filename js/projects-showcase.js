@@ -9,7 +9,7 @@
     const PROJECTS = window.PROJECTS || [];
     const IMG_BASE = new URL('../Imagenes/proyectos/live/', document.currentScript.src).href;
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const IMG_VERSION = '20261119'; // cambiar al actualizar capturas para saltarse la caché
+    const IMG_VERSION = '20261203'; // cambiar al actualizar capturas para saltarse la caché
     const img = (p, kind) => `${IMG_BASE}${p.id}-${kind}.${p.previewExtension || 'webp'}?v=${IMG_VERSION}`;
     const host = (url) => (url || '').replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '') || 'Vista local';
     const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
