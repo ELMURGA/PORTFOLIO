@@ -32,6 +32,7 @@ document.addEventListener('DOMContentLoaded', function () {
                 });
                 
                 if (response.ok) {
+                    if (window.trackEvent) window.trackEvent('Formulario de contacto enviado', { pagina: 'contacto' });
                     formStatus.className = 'success text-center p-4 rounded-lg';
                     formStatus.textContent = '¡Mensaje enviado con éxito! Te responderé pronto.';
                     contactForm.reset();

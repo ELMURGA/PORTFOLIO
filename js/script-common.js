@@ -134,3 +134,68 @@ document.addEventListener('DOMContentLoaded', function () {
     });
 
 });
+
+/* ================================
+   ANALÍTICA - acciones que Vercel no ve como páginas
+   (eventos personalizados de Vercel Web Analytics; máx. 2 datos por evento)
+   ================================ */
+(function () {
+    function track(name, data) {
+        try { if (window.va) window.va('event', { name: name, data: data }); } catch (e) { /* sin analítica */ }
+    }
+    window.trackEvent = track;
+
+    const pagina = function () { return location.pathname.replace(/\.html$/, '').replace(/\/index$/, '/') || '/'; };
+    const RED = { 'instagram.com': 'Instagram', 'github.com': 'GitHub', 'linkedin.com': 'LinkedIn' };
+
+    // Captura: así cuenta aunque otro script pare el clic
+    document.addEventListener('click', function (e) {
+        const el = e.target.closest('a, button');
+        if (!el) return;
+        const href = el.getAttribute('href') || '';
+
+        if (el.matches('[data-open]')) {
+            return track('Ver ficha de proyecto', { proyecto: el.dataset.open, vista: el.dataset.mode || 'normal' });
+        }
+        if (el.matches('.tech-head')) {
+            return track('Tecnologías abiertas', { area: el.querySelector('.tech-title').textContent });
+        }
+        if (el.matches('.footer-bar-copy')) {
+            return track('Contacto', { canal: 'Copiar email', pagina: pagina() });
+        }
+        if (/\.pdf$/i.test(href)) return track('Descarga CV', { pagina: pagina() });
+        if (href.startsWith('mailto:')) return track('Contacto', { canal: 'Email', pagina: pagina() });
+        if (href.startsWith('tel:')) return track('Contacto', { canal: 'Teléfono', pagina: pagina() });
+        if (/wa\.me|whatsapp/i.test(href)) return track('Contacto', { canal: 'WhatsApp', pagina: pagina() });
+        if (el.matches('.site-header__cta, .mobile-menu__cta')) {
+            return track('Contacto', { canal: 'Botón Cuéntame tu idea', pagina: pagina() });
+        }
+        if (/^https?:/i.test(href)) {
+            let host;
+            try { host = new URL(href).hostname.replace(/^www\./, ''); } catch (err) { return; }
+            if (host === location.hostname) return;
+            if (el.closest('.pv-btn, [class^="pg-"], [class*=" pg-"]')) {
+                return track('Visitar web de proyecto', { web: host + new URL(href).pathname.replace(/\/$/, ''), pagina: pagina() });
+            }
+            const red = Object.keys(RED).find(function (d) { return host.endsWith(d); });
+            if (red) return track('Red social', { red: RED[red], pagina: pagina() });
+            if (el.closest('.tech-tile')) return; // documentación de una tecnología
+            return track('Visitar web de proyecto', { web: host, pagina: pagina() });
+        }
+    }, true);
+
+    // Hasta dónde llega cada visitante en la portada (una vez por sección y visita)
+    document.addEventListener('DOMContentLoaded', function () {
+        if (!('IntersectionObserver' in window)) return;
+        const secciones = document.querySelectorAll('section[id]');
+        if (!secciones.length) return;
+        const io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (en) {
+                if (!en.isIntersecting) return;
+                track('Sección vista', { seccion: en.target.id, pagina: pagina() });
+                io.unobserve(en.target);
+            });
+        }, { threshold: 0.35 });
+        secciones.forEach(function (s) { io.observe(s); });
+    });
+})();
